@@ -1,0 +1,3 @@
+Rev A of the PCB was sent to the manufacturer, JLCPCB, on 9/2/2019.
+
+I have already determined that the switches S1-S4 and orange indicator LEDs won't do what I wanted. I wanted to be able to use the switch wether or not a trigger was hooked up to the input to trigger that input. I wanted the orange indicator LEDs to light up when the input was trigger. But this is what will happen in Rev A. The orange indicator LEDs will light as soon as +12V is connected to the InputCommon on all four inputs. And pressing the switch won't trigger the input unless the associated input terminal is attached to ground.
